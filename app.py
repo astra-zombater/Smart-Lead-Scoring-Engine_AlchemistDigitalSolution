@@ -34,7 +34,7 @@ def select(container, label, column, default):
                                format_func=str.title)
 
 
-st.title("🎯 Smart Lead Scoring & Conversion Predictor")
+st.title("Smart Lead Scoring & Conversion Predictor")
 simulator, queue, analytics = st.tabs(["Single Lead Simulator", "Batch Upload & Sales Queue",
                                        "Business Analytics"])
 
