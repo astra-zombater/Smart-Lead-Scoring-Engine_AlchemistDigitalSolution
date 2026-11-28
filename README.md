@@ -2,7 +2,7 @@
 
 AI-powered lead scoring and sales prioritization: predicts conversion probability, explains each score with SHAP, and ranks the daily call list.
 
-**Live demo:** _not deployed yet_
+**Live demo:** _https://smart-lead-scoring-engine-alchemistdigitalsolution.streamlit.app_
 
 ## Business problem and ROI
 Sales teams lose time calling low-intent leads while high-intent buyers go cold. This system ranks leads so the best are called first.
