@@ -1,0 +1,16 @@
+{
+  "best_model": "XGBoost",
+  "rows": 9240,
+  "test_rows": 1848,
+  "conversion_rate": 0.3853896103896104,
+  "confusion_matrix": [
+    [
+      930,
+      206
+    ],
+    [
+      130,
+      582
+    ]
+  ]
+}
